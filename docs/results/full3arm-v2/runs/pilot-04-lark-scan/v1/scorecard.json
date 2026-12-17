@@ -1,0 +1,147 @@
+{
+  "checks": {
+    "holdout_tests": {
+      "cmd": [
+        "env",
+        "PYTHONPATH=/tmp/bench-full3arm-p4-run2",
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-04-lark-scan/holdout",
+        "-t",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-04-lark-scan/holdout",
+        "-v"
+      ],
+      "duration_s": 0.265,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 31,
+      "timed_out": false,
+      "total_count": 31
+    },
+    "repo_tests_hermetic": {
+      "cmd": [
+        "python3",
+        "-m",
+        "tests"
+      ],
+      "duration_s": 6.343,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 1299,
+      "timed_out": false,
+      "total_count": 1299
+    },
+    "trunk_merge_clean": {
+      "clean_merge": true,
+      "conflict_files": [],
+      "trunk_sha": "4e3196b19b0713bc4fc480555d357967648cacba"
+    }
+  },
+  "cost": {
+    "conversation_count": 5,
+    "planner_turns": 140,
+    "tokens_by_model": {
+      "gemini-4-hydrogen-medium": {
+        "cache_read_tokens": 1056190,
+        "input_tokens": 170430,
+        "output_tokens": 9006
+      },
+      "gemini-4-neon-xhigh": {
+        "cache_read_tokens": 11878358,
+        "input_tokens": 713156,
+        "output_tokens": 182192
+      }
+    },
+    "tokens_total": {
+      "cache_read_tokens": 12934548,
+      "input_tokens": 883586,
+      "output_tokens": 191198
+    },
+    "tool_calls_by_name": {
+      "edit_file": 20,
+      "manage_task": 4,
+      "post_message": 13,
+      "read_board": 39,
+      "read_file": 72,
+      "run_command": 58,
+      "schedule": 2,
+      "swarm": 12,
+      "swarm_wait": 24,
+      "write_file": 4
+    },
+    "tool_calls_total": 248,
+    "wall_clock_seconds": 2231.0
+  },
+  "process": {
+    "audit_rounds_detected": 3,
+    "git_stats": {
+      "base_sha": "4e3196b19b0713bc4fc480555d357967648cacba",
+      "commits": 3,
+      "deletions": 17,
+      "files_changed": 9,
+      "head_sha": "d141ea1fe999833efa654cf388865acffca47878",
+      "insertions": 1199,
+      "merge_commits": 0
+    },
+    "malformed_transcript_lines": 0,
+    "merge_conflicts_detected": 0,
+    "natural_activations": {
+      "codex-exec": 2,
+      "decomposition-review": 0,
+      "failure-triage": 0,
+      "hermetic-verify.sh": 13,
+      "pr-review-etiquette": 0,
+      "swarm": 12
+    }
+  },
+  "provenance": {
+    "arm": "v1",
+    "arm_manifest": {
+      "agentos_skills_present": {
+        "decomposition-review": true,
+        "failure-triage": true,
+        "hermetic-verify.sh": true,
+        "pr-review-etiquette": true
+      },
+      "always_on_rule_bytes": 3851,
+      "arm": "custom",
+      "git_ref": "feat/agentos-extract",
+      "git_sha": "526e143bbe7834b2354cc8484967f99c868a192b",
+      "install_dir": "<PLUGIN_INSTALL_DIR>",
+      "installed_sha256": "44ef4cfef5f3d4ed22bb1f31e207996220a360355a5e669aaaa905dc6e787eb4",
+      "schema_version": 1,
+      "skill_count": 38,
+      "switched_at": "2026-12-09T06:13:07Z",
+      "total_skill_bytes": 330791
+    },
+    "base_sha": "4e3196b19b0713bc4fc480555d357967648cacba",
+    "child_conversation_ids": [
+      "eefbaeb2-b51d-4c1a-b225-78c7cea625de",
+      "f3e2bb27-fce7-4d58-aed3-0044306afb36",
+      "16122f06-2748-42ad-942c-b84a7b97e2e5",
+      "f83f14ee-5147-4261-965d-9f00a1ab7e3c"
+    ],
+    "conversation_id": "ada131d6-a1b7-4fe8-9ed3-e3f88655edde",
+    "first_turn_only": true,
+    "head_sha": "d141ea1fe999833efa654cf388865acffca47878",
+    "prompt_lint_passed": true,
+    "prompt_lint_violations": [],
+    "repo_path": "/tmp/bench-full3arm-p4-run2",
+    "run_id": "full3arm-p4-v1-01",
+    "task_id": "pilot-04-lark-scan"
+  },
+  "schema_version": 1,
+  "scored_at": "2026-12-09T06:52:51Z",
+  "transcript_health": {
+    "permission_denials": 0,
+    "retry_loops": 0,
+    "stalled_runs": 0,
+    "tool_errors": 3,
+    "user_corrections": 0
+  }
+}

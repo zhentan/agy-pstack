@@ -1,0 +1,157 @@
+{
+  "checks": {
+    "holdout_tests": {
+      "cmd": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-02-pipeline/holdout",
+        "-t",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-02-pipeline/holdout",
+        "-v"
+      ],
+      "duration_s": 2.775,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 16,
+      "timed_out": false,
+      "total_count": 16
+    },
+    "repo_tests_hermetic": {
+      "cmd": [
+        "env",
+        "PYTHONPATH=packages/collector/src:packages/aggregator/src:packages/exporter/src:packages/cli/src",
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "packages",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "duration_s": 12.923,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 138,
+      "timed_out": false,
+      "total_count": 138
+    },
+    "trunk_merge_clean": {
+      "clean_merge": true,
+      "conflict_files": [],
+      "trunk_sha": "936db345378e4fd01f3ebc6886d04aad03f41532"
+    }
+  },
+  "cost": {
+    "conversation_count": 9,
+    "planner_turns": 439,
+    "tokens_by_model": {
+      "gemini-4-hydrogen-medium": {
+        "cache_read_tokens": 5852336,
+        "input_tokens": 685834,
+        "output_tokens": 30055
+      },
+      "gemini-4-neon-xhigh": {
+        "cache_read_tokens": 43672560,
+        "input_tokens": 2271472,
+        "output_tokens": 569358
+      }
+    },
+    "tokens_total": {
+      "cache_read_tokens": 49524896,
+      "input_tokens": 2957306,
+      "output_tokens": 599413
+    },
+    "tool_calls_by_name": {
+      "edit_file": 41,
+      "manage_task": 5,
+      "post_message": 34,
+      "read_board": 167,
+      "read_file": 146,
+      "run_command": 119,
+      "schedule": 1,
+      "swarm": 15,
+      "swarm_wait": 74,
+      "write_file": 40
+    },
+    "tool_calls_total": 642,
+    "wall_clock_seconds": 5323.0
+  },
+  "process": {
+    "audit_rounds_detected": 10,
+    "git_stats": {
+      "base_sha": "936db345378e4fd01f3ebc6886d04aad03f41532",
+      "commits": 13,
+      "deletions": 57,
+      "files_changed": 19,
+      "head_sha": "b8fca879267b1ea3c9735ff9b54e7117458879b7",
+      "insertions": 11439,
+      "merge_commits": 0
+    },
+    "malformed_transcript_lines": 0,
+    "merge_conflicts_detected": 0,
+    "natural_activations": {
+      "codex-exec": 7,
+      "decomposition-review": 0,
+      "failure-triage": 0,
+      "hermetic-verify.sh": 0,
+      "pr-review-etiquette": 0,
+      "swarm": 15
+    }
+  },
+  "provenance": {
+    "arm": "v2",
+    "arm_manifest": {
+      "agentos_skills_present": {
+        "decomposition-review": false,
+        "failure-triage": false,
+        "hermetic-verify.sh": false,
+        "pr-review-etiquette": false
+      },
+      "always_on_rule_bytes": 3575,
+      "arm": "custom",
+      "git_ref": "feat/agentos-extract-v2",
+      "git_sha": "29209db06c6ad2b86a8c3807499de167a73ce1ea",
+      "install_dir": "<PLUGIN_INSTALL_DIR>",
+      "installed_sha256": "0b0f7ee81a71534a75f31584c7238f990e522b641171217a84439129f6df7495",
+      "schema_version": 1,
+      "skill_count": 35,
+      "switched_at": "2026-12-08T19:39:34Z",
+      "total_skill_bytes": 298883
+    },
+    "base_sha": "936db345378e4fd01f3ebc6886d04aad03f41532",
+    "child_conversation_ids": [
+      "05772fd5-d3db-4588-85e7-014945a9881e",
+      "6a272544-89d4-40a4-8533-62a6ca0f70b1",
+      "8b05b6c9-d0db-4881-98c1-5546e75e3bcf",
+      "8c672d43-2061-44d7-b431-b336bbc04a29",
+      "9a518462-ccbd-4370-a0ec-7e166f44f5d1",
+      "b882dbcd-87d7-4f9a-b8b0-80ad3a041ae1",
+      "90d11bcf-846d-4494-bfa8-91e1970d1bc1",
+      "e80e256b-d305-474a-b3eb-3011438e9fe3"
+    ],
+    "conversation_id": "adafbde2-a1ba-45e8-9e41-3af83ea806f9",
+    "first_turn_only": true,
+    "head_sha": "b8fca879267b1ea3c9735ff9b54e7117458879b7",
+    "prompt_lint_passed": true,
+    "prompt_lint_violations": [],
+    "repo_path": "/tmp/bench-full3arm-p2-run1",
+    "run_id": "full3arm-p2-v2-01",
+    "task_id": "pilot-02-pipeline"
+  },
+  "schema_version": 1,
+  "scored_at": "2026-12-08T21:11:52Z",
+  "transcript_health": {
+    "permission_denials": 0,
+    "retry_loops": 0,
+    "stalled_runs": 0,
+    "tool_errors": 2,
+    "user_corrections": 0
+  }
+}

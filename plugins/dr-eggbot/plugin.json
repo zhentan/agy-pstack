@@ -1,0 +1,25 @@
+{
+  "name": "dr-eggbot",
+  "displayName": "Dr. Eggbot",
+  "version": "0.1.0",
+  "description": "Goal-first bot designer and fleet supervisor: one job, explicit anti-jobs, one voice, minimal tools, plus transcript and routine healthchecks.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/eggbot Design a focused bot that triages my new GitHub issues every weekday morning",
+    "/transcript-healthcheck Audit my recent conversations for repeated friction and wasted turns",
+    "/routine-healthcheck Audit my scheduled sidecars for broken prompts, wide permissions, and silent failures"
+  ],
+  "author": {
+    "name": "zhentan"
+  },
+  "license": "MIT",
+  "keywords": [
+    "bots",
+    "automation",
+    "agents",
+    "sidecars",
+    "routines",
+    "healthcheck",
+    "eggbot"
+  ]
+}

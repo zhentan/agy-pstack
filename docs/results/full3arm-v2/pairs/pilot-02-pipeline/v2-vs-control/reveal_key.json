@@ -1,0 +1,17 @@
+{
+  "X": {
+    "arm": "v2",
+    "conversation_id": "adafbde2-a1ba-45e8-9e41-3af83ea806f9",
+    "run_dir": "<REPO_ROOT>/benchmarks/results/full3arm-v2/pilot-02-pipeline/v2-01",
+    "run_id": "full3arm-p2-v2-01"
+  },
+  "Y": {
+    "arm": "control",
+    "conversation_id": "27678d1a-920d-49db-8d89-d0058e9d6a9f",
+    "run_dir": "<REPO_ROOT>/benchmarks/results/ablation-02-pipeline/control-02",
+    "run_id": "ablation-p2-control-02"
+  },
+  "exported_at": "2026-12-09T08:01:22Z",
+  "schema_version": 1,
+  "task_id": "pilot-02-pipeline"
+}

@@ -1,0 +1,155 @@
+{
+  "checks": {
+    "holdout_tests": {
+      "cmd": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-01-ledger/holdout",
+        "-t",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-01-ledger/holdout",
+        "-v"
+      ],
+      "duration_s": 4.786,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 16,
+      "timed_out": false,
+      "total_count": 16
+    },
+    "repo_tests_hermetic": {
+      "cmd": [
+        "env",
+        "PYTHONPATH=src",
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "duration_s": 14.202,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 122,
+      "timed_out": false,
+      "total_count": 122
+    },
+    "trunk_merge_clean": {
+      "clean_merge": true,
+      "conflict_files": [],
+      "trunk_sha": "148b5e6294bd3b920b2e52ea0d77a2a6ba3b5c58"
+    }
+  },
+  "cost": {
+    "conversation_count": 9,
+    "planner_turns": 307,
+    "tokens_by_model": {
+      "gemini-4-hydrogen-medium": {
+        "cache_read_tokens": 3273381,
+        "input_tokens": 598951,
+        "output_tokens": 21181
+      },
+      "gemini-4-neon-xhigh": {
+        "cache_read_tokens": 27933953,
+        "input_tokens": 1725803,
+        "output_tokens": 521346
+      }
+    },
+    "tokens_total": {
+      "cache_read_tokens": 31207334,
+      "input_tokens": 2324754,
+      "output_tokens": 542527
+    },
+    "tool_calls_by_name": {
+      "edit_file": 38,
+      "manage_task": 3,
+      "post_message": 14,
+      "read_board": 92,
+      "read_file": 113,
+      "run_command": 98,
+      "schedule": 2,
+      "swarm": 23,
+      "swarm_wait": 50,
+      "write_file": 22
+    },
+    "tool_calls_total": 455,
+    "wall_clock_seconds": 4974.0
+  },
+  "process": {
+    "audit_rounds_detected": 8,
+    "git_stats": {
+      "base_sha": "148b5e6294bd3b920b2e52ea0d77a2a6ba3b5c58",
+      "commits": 12,
+      "deletions": 0,
+      "files_changed": 13,
+      "head_sha": "e115140838c0284cd57fda02227a06a4970506ea",
+      "insertions": 8799,
+      "merge_commits": 5
+    },
+    "malformed_transcript_lines": 0,
+    "merge_conflicts_detected": 0,
+    "natural_activations": {
+      "codex-exec": 5,
+      "decomposition-review": 0,
+      "failure-triage": 0,
+      "hermetic-verify.sh": 0,
+      "pr-review-etiquette": 0,
+      "swarm": 23
+    }
+  },
+  "provenance": {
+    "arm": "v2",
+    "arm_manifest": {
+      "agentos_skills_present": {
+        "decomposition-review": false,
+        "failure-triage": false,
+        "hermetic-verify.sh": false,
+        "pr-review-etiquette": false
+      },
+      "always_on_rule_bytes": 3575,
+      "arm": "custom",
+      "git_ref": "feat/agentos-extract-v2",
+      "git_sha": "29209db06c6ad2b86a8c3807499de167a73ce1ea",
+      "install_dir": "<PLUGIN_INSTALL_DIR>",
+      "installed_sha256": "0b0f7ee81a71534a75f31584c7238f990e522b641171217a84439129f6df7495",
+      "schema_version": 1,
+      "skill_count": 35,
+      "switched_at": "2026-12-08T18:14:36Z",
+      "total_skill_bytes": 298883
+    },
+    "base_sha": "148b5e6294bd3b920b2e52ea0d77a2a6ba3b5c58",
+    "child_conversation_ids": [
+      "db37c4e7-cce1-4e4a-91db-cbb256ca4288",
+      "d0b8aa77-4fc6-4be0-af59-e3fffc572235",
+      "f58de84f-562f-4339-abcb-fcfadc9f17d5",
+      "b5598053-53c5-4357-ad5d-b13d630434f7",
+      "c6681c73-8686-4ac2-bea3-33fb366d8deb",
+      "d616e010-e6d6-4db3-bdfb-0bf6ae5a6ee7",
+      "e283c74f-78a7-4f98-9ed9-11f4cb62e9ee",
+      "afb125fc-2262-4979-a7e8-ed1ae5293fe2"
+    ],
+    "conversation_id": "b10a0be2-1fb3-464f-83a5-1b6dfb1f00e7",
+    "first_turn_only": true,
+    "head_sha": "e115140838c0284cd57fda02227a06a4970506ea",
+    "prompt_lint_passed": true,
+    "prompt_lint_violations": [],
+    "repo_path": "/tmp/bench-full3arm-p1-run1",
+    "run_id": "full3arm-p1-v2-01",
+    "task_id": "pilot-01-ledger"
+  },
+  "schema_version": 1,
+  "scored_at": "2026-12-08T19:39:24Z",
+  "transcript_health": {
+    "permission_denials": 1,
+    "retry_loops": 0,
+    "stalled_runs": 0,
+    "tool_errors": 6,
+    "user_corrections": 0
+  }
+}

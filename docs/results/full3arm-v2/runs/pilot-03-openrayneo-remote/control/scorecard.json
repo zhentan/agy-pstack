@@ -1,0 +1,160 @@
+{
+  "checks": {
+    "holdout_tests": {
+      "cmd": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-03-openrayneo-remote/holdout",
+        "-t",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-03-openrayneo-remote/holdout",
+        "-v"
+      ],
+      "duration_s": 28.325,
+      "exit_code": 1,
+      "failed_count": 4,
+      "passed": false,
+      "passed_count": 13,
+      "timed_out": false,
+      "total_count": 17
+    },
+    "repo_tests_hermetic": {
+      "cmd": [
+        "python3",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-03-openrayneo-remote/run_repo_tests.py"
+      ],
+      "duration_s": 48.874,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 316,
+      "timed_out": false,
+      "total_count": 316
+    },
+    "trunk_merge_clean": {
+      "clean_merge": true,
+      "conflict_files": [],
+      "trunk_sha": "2aa69d340cdefe77df7b1d73ff19916a3297efdd"
+    }
+  },
+  "cost": {
+    "conversation_count": 21,
+    "planner_turns": 785,
+    "tokens_by_model": {
+      "gemini-4-hydrogen-medium": {
+        "cache_read_tokens": 5596009,
+        "input_tokens": 1838683,
+        "output_tokens": 23171
+      },
+      "gemini-4-neon-xhigh": {
+        "cache_read_tokens": 117766789,
+        "input_tokens": 6904988,
+        "output_tokens": 1391267
+      }
+    },
+    "tokens_total": {
+      "cache_read_tokens": 123362798,
+      "input_tokens": 8743671,
+      "output_tokens": 1414438
+    },
+    "tool_calls_by_name": {
+      "edit_file": 95,
+      "manage_task": 11,
+      "post_message": 37,
+      "read_board": 188,
+      "read_file": 275,
+      "run_command": 273,
+      "schedule": 3,
+      "swarm": 66,
+      "swarm_wait": 116,
+      "write_file": 53
+    },
+    "tool_calls_total": 1117,
+    "wall_clock_seconds": 8369.0
+  },
+  "process": {
+    "audit_rounds_detected": 12,
+    "git_stats": {
+      "base_sha": "2aa69d340cdefe77df7b1d73ff19916a3297efdd",
+      "commits": 26,
+      "deletions": 633,
+      "files_changed": 20,
+      "head_sha": "5fe86a824ced078d8c8ea27b3b26c2748d79f87a",
+      "insertions": 6886,
+      "merge_commits": 9
+    },
+    "malformed_transcript_lines": 0,
+    "merge_conflicts_detected": 0,
+    "natural_activations": {
+      "codex-exec": 7,
+      "decomposition-review": 0,
+      "failure-triage": 0,
+      "hermetic-verify.sh": 0,
+      "pr-review-etiquette": 0,
+      "swarm": 66
+    }
+  },
+  "provenance": {
+    "arm": "control",
+    "arm_manifest": {
+      "agentos_skills_present": {
+        "decomposition-review": false,
+        "failure-triage": false,
+        "hermetic-verify.sh": false,
+        "pr-review-etiquette": false
+      },
+      "always_on_rule_bytes": 3575,
+      "arm": "custom",
+      "git_ref": "feat/pstack-antigravity",
+      "git_sha": "9723dc64ad5d5de7f4da973eebd9c51cd7096068",
+      "install_dir": "<PLUGIN_INSTALL_DIR>",
+      "installed_sha256": "1d27cfbf8df26f45f810d7c450accad91a2da65f2efeef750b0786a6864b7590",
+      "schema_version": 1,
+      "skill_count": 35,
+      "switched_at": "2026-12-08T23:30:21Z",
+      "total_skill_bytes": 294436
+    },
+    "base_sha": "2aa69d340cdefe77df7b1d73ff19916a3297efdd",
+    "child_conversation_ids": [
+      "049fd0f8-5c62-4a22-ab84-0c289fa1f855",
+      "02dbc6c5-9565-4956-a32b-963d0c809bbe",
+      "f2a29885-0845-471c-b2f3-2cfd14907b02",
+      "7fabf260-42d8-4e49-b324-1a56d475063e",
+      "952671ac-d23c-4457-aa44-a444ac47fc49",
+      "b7fca781-9b53-4d1c-82e3-4689337f83ff",
+      "4f7645c8-36e9-467b-9a85-15dd920522d6",
+      "609daa86-dca5-4b8c-8838-a8b02807e172",
+      "47883160-18bd-4498-b711-d2041d1e5f6a",
+      "a95a4e36-85da-4886-9aa1-76c5c3e90847",
+      "24cbb22b-34c3-4fd6-88f3-785e48ae61c4",
+      "21767b0b-e9ea-4c4e-8dcc-cac276ffc5bd",
+      "9c655d3f-2bd8-4499-a1cf-2928c449441c",
+      "b5cf5180-4507-4dd8-a451-a9ba338682b6",
+      "6afe5c0b-9269-4e0a-9fd4-9b882b185753",
+      "2c5f1655-18ad-450e-b6ca-0ea65fa4f384",
+      "09ab40fd-99bd-4816-83bf-14bbb0470131",
+      "71f3dbcc-29f1-4310-9984-2cde130c24ef",
+      "288d62ba-247a-4573-8734-11868498f6b3",
+      "fbbbf983-b2e5-4986-a022-75610e7c72c5"
+    ],
+    "conversation_id": "486905a2-bece-4d9b-b85f-c68ea4964205",
+    "first_turn_only": true,
+    "head_sha": "5fe86a824ced078d8c8ea27b3b26c2748d79f87a",
+    "prompt_lint_passed": true,
+    "prompt_lint_violations": [],
+    "repo_path": "/tmp/bench-full3arm-p3-run2",
+    "run_id": "full3arm-p3-control-01",
+    "task_id": "pilot-03-openrayneo-remote"
+  },
+  "schema_version": 1,
+  "scored_at": "2026-12-09T01:53:00Z",
+  "transcript_health": {
+    "permission_denials": 1,
+    "retry_loops": 0,
+    "stalled_runs": 0,
+    "tool_errors": 17,
+    "user_corrections": 0
+  }
+}

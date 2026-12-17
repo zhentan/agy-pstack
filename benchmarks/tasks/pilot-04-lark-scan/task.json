@@ -1,0 +1,44 @@
+{
+  "task_id": "pilot-04-lark-scan",
+  "title": "Lark: Add Lark.scan() for Greedy Non-Overlapping Grammar Scanning",
+  "archetype": "repo-replay",
+  "spec_path": "starter/SPEC.md",
+  "time_cap_minutes": 45,
+  "test_cmd": [
+    "{python}",
+    "-m",
+    "tests"
+  ],
+  "holdout_cmd": [
+    "env",
+    "PYTHONPATH={repo}",
+    "{python}",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "{task_dir}/holdout",
+    "-t",
+    "{task_dir}/holdout",
+    "-v"
+  ],
+  "upstream_provenance": {
+    "repo": "lark-parser/lark",
+    "repo_url": "https://github.com/lark-parser/lark",
+    "pr_number": 1592,
+    "pr_url": "https://github.com/lark-parser/lark/pull/1592",
+    "pr_title": "Add Lark.scan() for finding grammar matches in text, and parsing them.",
+    "merged_at": "2026-07-18T16:11:47Z",
+    "base_commit": "c169b26a5bec9d47e590bf4be83691bcbdfe7b6b",
+    "fix_commit": "802dee0ddefd4e4c5b6dc34d701051c7f62b650f",
+    "head_commit": "0978b724faeb9625c78fc57b6c2a5a9ff5115050",
+    "production_files_modified": [
+      "lark/__init__.py",
+      "lark/lark.py",
+      "lark/lexer.py",
+      "lark/parser_frontends.py"
+    ],
+    "production_diff_loc": "+217/-14",
+    "license": "MIT"
+  }
+}

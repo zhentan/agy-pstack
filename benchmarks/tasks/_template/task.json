@@ -1,0 +1,29 @@
+{
+  "task_id": "__TASK_ID__",
+  "title": "__TITLE__",
+  "archetype": "__ARCHETYPE__",
+  "spec_path": "starter/SPEC.md",
+  "time_cap_minutes": 45,
+  "test_cmd": [
+    "env",
+    "PYTHONPATH=src",
+    "{python}",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "holdout_cmd": [
+    "{python}",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "{task_dir}/holdout",
+    "-t",
+    "{task_dir}/holdout",
+    "-v"
+  ]
+}

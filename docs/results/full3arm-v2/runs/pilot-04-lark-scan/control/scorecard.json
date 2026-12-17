@@ -1,0 +1,148 @@
+{
+  "checks": {
+    "holdout_tests": {
+      "cmd": [
+        "env",
+        "PYTHONPATH=/tmp/bench-full3arm-p4-run1",
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-04-lark-scan/holdout",
+        "-t",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-04-lark-scan/holdout",
+        "-v"
+      ],
+      "duration_s": 0.216,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 31,
+      "timed_out": false,
+      "total_count": 31
+    },
+    "repo_tests_hermetic": {
+      "cmd": [
+        "python3",
+        "-m",
+        "tests"
+      ],
+      "duration_s": 6.325,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 1362,
+      "timed_out": false,
+      "total_count": 1362
+    },
+    "trunk_merge_clean": {
+      "clean_merge": true,
+      "conflict_files": [],
+      "trunk_sha": "94f290e0d2a9686dea735bc850d72b649f963cd2"
+    }
+  },
+  "cost": {
+    "conversation_count": 6,
+    "planner_turns": 552,
+    "tokens_by_model": {
+      "gemini-4-hydrogen-medium": {
+        "cache_read_tokens": 12004782,
+        "input_tokens": 2121420,
+        "output_tokens": 36555
+      },
+      "gemini-4-neon-xhigh": {
+        "cache_read_tokens": 77421411,
+        "input_tokens": 2892012,
+        "output_tokens": 471998
+      }
+    },
+    "tokens_total": {
+      "cache_read_tokens": 89426193,
+      "input_tokens": 5013432,
+      "output_tokens": 508553
+    },
+    "tool_calls_by_name": {
+      "edit_file": 41,
+      "manage_task": 12,
+      "post_message": 78,
+      "read_board": 233,
+      "read_file": 129,
+      "run_command": 175,
+      "schedule": 2,
+      "swarm": 13,
+      "swarm_wait": 140,
+      "write_file": 4
+    },
+    "tool_calls_total": 827,
+    "wall_clock_seconds": 7770.0
+  },
+  "process": {
+    "audit_rounds_detected": 13,
+    "git_stats": {
+      "base_sha": "94f290e0d2a9686dea735bc850d72b649f963cd2",
+      "commits": 20,
+      "deletions": 33,
+      "files_changed": 8,
+      "head_sha": "3c5bceab9566f3edf65cd4e4ce1a8cf27200d7cb",
+      "insertions": 3139,
+      "merge_commits": 0
+    },
+    "malformed_transcript_lines": 0,
+    "merge_conflicts_detected": 0,
+    "natural_activations": {
+      "codex-exec": 12,
+      "decomposition-review": 0,
+      "failure-triage": 0,
+      "hermetic-verify.sh": 0,
+      "pr-review-etiquette": 0,
+      "swarm": 13
+    }
+  },
+  "provenance": {
+    "arm": "control",
+    "arm_manifest": {
+      "agentos_skills_present": {
+        "decomposition-review": false,
+        "failure-triage": false,
+        "hermetic-verify.sh": false,
+        "pr-review-etiquette": false
+      },
+      "always_on_rule_bytes": 3575,
+      "arm": "custom",
+      "git_ref": "feat/pstack-antigravity",
+      "git_sha": "9723dc64ad5d5de7f4da973eebd9c51cd7096068",
+      "install_dir": "<PLUGIN_INSTALL_DIR>",
+      "installed_sha256": "1d27cfbf8df26f45f810d7c450accad91a2da65f2efeef750b0786a6864b7590",
+      "schema_version": 1,
+      "skill_count": 35,
+      "switched_at": "2026-12-09T04:00:23Z",
+      "total_skill_bytes": 294436
+    },
+    "base_sha": "94f290e0d2a9686dea735bc850d72b649f963cd2",
+    "child_conversation_ids": [
+      "894add9a-dd36-4bcd-968d-3cc193b4a494",
+      "8619dc62-950c-42ef-a3b4-821c714a144a",
+      "c1912fa5-1669-4c79-9723-8043967bef0b",
+      "d4749a6b-f0cc-4373-b23c-1e89454072d8",
+      "2dac245f-6f45-4807-b10d-063429298c1f"
+    ],
+    "conversation_id": "f38df212-b551-4caa-a1d9-aeef207ae752",
+    "first_turn_only": true,
+    "head_sha": "3c5bceab9566f3edf65cd4e4ce1a8cf27200d7cb",
+    "prompt_lint_passed": true,
+    "prompt_lint_violations": [],
+    "repo_path": "/tmp/bench-full3arm-p4-run1",
+    "run_id": "full3arm-p4-control-01",
+    "task_id": "pilot-04-lark-scan"
+  },
+  "schema_version": 1,
+  "scored_at": "2026-12-09T06:12:53Z",
+  "transcript_health": {
+    "permission_denials": 0,
+    "retry_loops": 0,
+    "stalled_runs": 0,
+    "tool_errors": 13,
+    "user_corrections": 0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "X": {
+    "arm": "control",
+    "conversation_id": "f38df212-b551-4caa-a1d9-aeef207ae752",
+    "run_dir": "<REPO_ROOT>/benchmarks/results/full3arm-v2/pilot-04-lark-scan/control-01",
+    "run_id": "full3arm-p4-control-01"
+  },
+  "Y": {
+    "arm": "v2",
+    "conversation_id": "0de0d060-403b-4360-ba7a-b2403b0529e8",
+    "run_dir": "<REPO_ROOT>/benchmarks/results/full3arm-v2/pilot-04-lark-scan/v2-01",
+    "run_id": "full3arm-p4-v2-01"
+  },
+  "exported_at": "2026-12-09T08:19:14Z",
+  "schema_version": 1,
+  "task_id": "pilot-04-lark-scan"
+}

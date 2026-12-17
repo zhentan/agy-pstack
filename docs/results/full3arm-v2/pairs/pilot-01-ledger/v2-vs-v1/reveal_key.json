@@ -1,0 +1,17 @@
+{
+  "X": {
+    "arm": "v2",
+    "conversation_id": "b10a0be2-1fb3-464f-83a5-1b6dfb1f00e7",
+    "run_dir": "<REPO_ROOT>/benchmarks/results/full3arm-v2/pilot-01-ledger/v2-01",
+    "run_id": "full3arm-p1-v2-01"
+  },
+  "Y": {
+    "arm": "treatment",
+    "conversation_id": "c94123bc-8cae-49d6-97bd-7cb273b8bbfe",
+    "run_dir": "<REPO_ROOT>/benchmarks/results/pilot-01-ledger/pilot01-treatment-01",
+    "run_id": "pilot01-treatment-01"
+  },
+  "exported_at": "2026-12-09T07:58:39Z",
+  "schema_version": 1,
+  "task_id": "pilot-01-ledger"
+}

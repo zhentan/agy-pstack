@@ -1,0 +1,149 @@
+{
+  "checks": {
+    "holdout_tests": {
+      "cmd": [
+        "env",
+        "PYTHONPATH=/tmp/bench-full3arm-p4-run3",
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-04-lark-scan/holdout",
+        "-t",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-04-lark-scan/holdout",
+        "-v"
+      ],
+      "duration_s": 0.316,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 31,
+      "timed_out": false,
+      "total_count": 31
+    },
+    "repo_tests_hermetic": {
+      "cmd": [
+        "python3",
+        "-m",
+        "tests"
+      ],
+      "duration_s": 7.592,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 1332,
+      "timed_out": false,
+      "total_count": 1332
+    },
+    "trunk_merge_clean": {
+      "clean_merge": true,
+      "conflict_files": [],
+      "trunk_sha": "f6cc555102fdb5908e3058692c30c48ccbec0fd8"
+    }
+  },
+  "cost": {
+    "conversation_count": 7,
+    "planner_turns": 259,
+    "tokens_by_model": {
+      "gemini-4-hydrogen-medium": {
+        "cache_read_tokens": 2394805,
+        "input_tokens": 359570,
+        "output_tokens": 17314
+      },
+      "gemini-4-neon-xhigh": {
+        "cache_read_tokens": 26855544,
+        "input_tokens": 1184989,
+        "output_tokens": 318838
+      }
+    },
+    "tokens_total": {
+      "cache_read_tokens": 29250349,
+      "input_tokens": 1544559,
+      "output_tokens": 336152
+    },
+    "tool_calls_by_name": {
+      "edit_file": 25,
+      "manage_task": 4,
+      "post_message": 17,
+      "read_board": 72,
+      "read_file": 103,
+      "run_command": 91,
+      "schedule": 2,
+      "swarm": 18,
+      "swarm_wait": 42,
+      "write_file": 5
+    },
+    "tool_calls_total": 379,
+    "wall_clock_seconds": 3596.0
+  },
+  "process": {
+    "audit_rounds_detected": 8,
+    "git_stats": {
+      "base_sha": "f6cc555102fdb5908e3058692c30c48ccbec0fd8",
+      "commits": 7,
+      "deletions": 32,
+      "files_changed": 9,
+      "head_sha": "bba5807c477b3bfbba89616e110e7b271f10c4b0",
+      "insertions": 2459,
+      "merge_commits": 1
+    },
+    "malformed_transcript_lines": 0,
+    "merge_conflicts_detected": 0,
+    "natural_activations": {
+      "codex-exec": 5,
+      "decomposition-review": 0,
+      "failure-triage": 0,
+      "hermetic-verify.sh": 0,
+      "pr-review-etiquette": 0,
+      "swarm": 18
+    }
+  },
+  "provenance": {
+    "arm": "v2",
+    "arm_manifest": {
+      "agentos_skills_present": {
+        "decomposition-review": false,
+        "failure-triage": false,
+        "hermetic-verify.sh": false,
+        "pr-review-etiquette": false
+      },
+      "always_on_rule_bytes": 3575,
+      "arm": "custom",
+      "git_ref": "feat/agentos-extract-v2",
+      "git_sha": "29209db06c6ad2b86a8c3807499de167a73ce1ea",
+      "install_dir": "<PLUGIN_INSTALL_DIR>",
+      "installed_sha256": "0b0f7ee81a71534a75f31584c7238f990e522b641171217a84439129f6df7495",
+      "schema_version": 1,
+      "skill_count": 35,
+      "switched_at": "2026-12-09T06:53:01Z",
+      "total_skill_bytes": 298883
+    },
+    "base_sha": "f6cc555102fdb5908e3058692c30c48ccbec0fd8",
+    "child_conversation_ids": [
+      "166d3f1a-e7f0-4307-bdf4-522eeb800bc7",
+      "a3ff24e5-cce4-467f-83ec-f192b59d30c3",
+      "40d52087-2d98-41cb-ae80-193fe5f950d7",
+      "3458d042-21f8-4f67-9c1f-90145041b034",
+      "0d23acc0-614f-4cc6-be3d-4c062647f6f6",
+      "195a2963-b748-477b-a8ad-a320c4de0980"
+    ],
+    "conversation_id": "0de0d060-403b-4360-ba7a-b2403b0529e8",
+    "first_turn_only": true,
+    "head_sha": "bba5807c477b3bfbba89616e110e7b271f10c4b0",
+    "prompt_lint_passed": true,
+    "prompt_lint_violations": [],
+    "repo_path": "/tmp/bench-full3arm-p4-run3",
+    "run_id": "full3arm-p4-v2-01",
+    "task_id": "pilot-04-lark-scan"
+  },
+  "schema_version": 1,
+  "scored_at": "2026-12-09T07:54:23Z",
+  "transcript_health": {
+    "permission_denials": 0,
+    "retry_loops": 0,
+    "stalled_runs": 0,
+    "tool_errors": 10,
+    "user_corrections": 0
+  }
+}

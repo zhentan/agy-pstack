@@ -1,0 +1,22 @@
+{
+  "task_id": "pilot-03-openrayneo-remote",
+  "title": "OpenRayneo Component 3: Persistent Agent Session, Voice Remote & 20x5 Hybrid HUD",
+  "archetype": "repo-replay",
+  "spec_path": "starter/SPEC.md",
+  "time_cap_minutes": 60,
+  "test_cmd": [
+    "{python}",
+    "{task_dir}/run_repo_tests.py"
+  ],
+  "holdout_cmd": [
+    "{python}",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "{task_dir}/holdout",
+    "-t",
+    "{task_dir}/holdout",
+    "-v"
+  ]
+}

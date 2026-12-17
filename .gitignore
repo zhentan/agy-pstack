@@ -1,0 +1,8 @@
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.superpowers/
+.worktrees/
+.audit/
+benchmarks/results/

@@ -1,0 +1,158 @@
+{
+  "checks": {
+    "holdout_tests": {
+      "cmd": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-02-pipeline/holdout",
+        "-t",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-02-pipeline/holdout",
+        "-v"
+      ],
+      "duration_s": 2.756,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 16,
+      "timed_out": false,
+      "total_count": 16
+    },
+    "repo_tests_hermetic": {
+      "cmd": [
+        "env",
+        "PYTHONPATH=packages/collector/src:packages/aggregator/src:packages/exporter/src:packages/cli/src",
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "packages",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "duration_s": 5.001,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 82,
+      "timed_out": false,
+      "total_count": 82
+    },
+    "trunk_merge_clean": {
+      "clean_merge": true,
+      "conflict_files": [],
+      "trunk_sha": "0353b80021b15815097011aa1a55ef076187d04f"
+    }
+  },
+  "cost": {
+    "conversation_count": 10,
+    "planner_turns": 231,
+    "tokens_by_model": {
+      "gemini-4-hydrogen-medium": {
+        "cache_read_tokens": 1674572,
+        "input_tokens": 585150,
+        "output_tokens": 13308
+      },
+      "gemini-4-neon-xhigh": {
+        "cache_read_tokens": 17590286,
+        "input_tokens": 1200375,
+        "output_tokens": 393520
+      }
+    },
+    "tokens_total": {
+      "cache_read_tokens": 19264858,
+      "input_tokens": 1785525,
+      "output_tokens": 406828
+    },
+    "tool_calls_by_name": {
+      "edit_file": 26,
+      "manage_task": 3,
+      "post_message": 16,
+      "read_board": 67,
+      "read_file": 116,
+      "run_command": 91,
+      "schedule": 2,
+      "swarm": 19,
+      "swarm_wait": 45,
+      "write_file": 33
+    },
+    "tool_calls_total": 418,
+    "wall_clock_seconds": 3656.0
+  },
+  "process": {
+    "audit_rounds_detected": 7,
+    "git_stats": {
+      "base_sha": "0353b80021b15815097011aa1a55ef076187d04f",
+      "commits": 11,
+      "deletions": 68,
+      "files_changed": 20,
+      "head_sha": "af39d47f1ba74808307059c2c4727e12b51a7b35",
+      "insertions": 5179,
+      "merge_commits": 4
+    },
+    "malformed_transcript_lines": 0,
+    "merge_conflicts_detected": 0,
+    "natural_activations": {
+      "codex-exec": 4,
+      "decomposition-review": 2,
+      "failure-triage": 2,
+      "hermetic-verify.sh": 30,
+      "pr-review-etiquette": 0,
+      "swarm": 19
+    }
+  },
+  "provenance": {
+    "arm": "treatment",
+    "arm_manifest": {
+      "agentos_skills_present": {
+        "decomposition-review": true,
+        "failure-triage": true,
+        "hermetic-verify.sh": true,
+        "pr-review-etiquette": true
+      },
+      "always_on_rule_bytes": 3851,
+      "arm": "treatment",
+      "git_ref": "feat/agentos-extract",
+      "git_sha": "526e143bbe7834b2354cc8484967f99c868a192b",
+      "install_dir": "<PLUGIN_INSTALL_DIR>",
+      "installed_sha256": "44ef4cfef5f3d4ed22bb1f31e207996220a360355a5e669aaaa905dc6e787eb4",
+      "schema_version": 1,
+      "skill_count": 38,
+      "switched_at": "2026-12-07T21:27:10Z",
+      "total_skill_bytes": 330791
+    },
+    "base_sha": "0353b80021b15815097011aa1a55ef076187d04f",
+    "child_conversation_ids": [
+      "01caea03-863d-40d0-9a43-08239e2bb5a0",
+      "c655d211-ceaf-428d-a8a8-e79e7c04d44e",
+      "9546a451-ed11-4cd8-9ddb-7a305728011f",
+      "798afeba-88d7-465e-981b-490dbe456353",
+      "75811d9b-aa52-4c46-926c-9d9ba338d4c2",
+      "a3f1bdab-5ae9-444a-947c-f303f5e359d5",
+      "eee954d9-9718-4778-a7bb-79896bcd8391",
+      "83abd368-34b7-45c6-8e0e-01b3903db958",
+      "f10db1cb-c9e6-46b5-affb-64e8580537a7"
+    ],
+    "conversation_id": "b7b2cfbb-4d09-4660-b255-4e7cc814c76b",
+    "first_turn_only": true,
+    "head_sha": "af39d47f1ba74808307059c2c4727e12b51a7b35",
+    "prompt_lint_passed": true,
+    "prompt_lint_violations": [],
+    "repo_path": "/tmp/bench-pilot02-run1",
+    "run_id": "pilot02-treatment-01",
+    "task_id": "pilot-02-pipeline"
+  },
+  "schema_version": 1,
+  "scored_at": "2026-12-07T22:31:52Z",
+  "transcript_health": {
+    "permission_denials": 0,
+    "retry_loops": 0,
+    "stalled_runs": 0,
+    "tool_errors": 2,
+    "user_corrections": 0
+  }
+}

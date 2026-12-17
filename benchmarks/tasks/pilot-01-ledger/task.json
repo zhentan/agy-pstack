@@ -1,0 +1,27 @@
+{
+  "task_id": "pilot-01-ledger",
+  "title": "TaskLedger: Hash-Chained Local Audit Ledger CLI & Signed Webhook Forwarder",
+  "time_cap_minutes": 35,
+  "test_cmd": [
+    "env",
+    "PYTHONPATH=src",
+    "{python}",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "holdout_cmd": [
+    "{python}",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "{task_dir}/holdout",
+    "-t",
+    "{task_dir}/holdout",
+    "-v"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "benchmarked_tags": {
+    "ablation6": "bench/ablation6-3bbf3bf",
+    "control": "bench/control-9723dc6",
+    "v1": "bench/v1-526e143",
+    "v2": "bench/v2-29209db"
+  },
+  "coordinator_model": "gemini-4-neon-xhigh",
+  "judge_model": "gpt-6.2-astra",
+  "judge_reasoning_effort": "high",
+  "pairs": [
+    {
+      "judge_verdict": "pairs/pilot-01-ledger/v2-vs-control/judge_verdict.md",
+      "matchup": "v2-vs-control",
+      "reveal_key": "pairs/pilot-01-ledger/v2-vs-control/reveal_key.json",
+      "task_id": "pilot-01-ledger"
+    },
+    {
+      "judge_verdict": "pairs/pilot-01-ledger/v2-vs-v1/judge_verdict.md",
+      "matchup": "v2-vs-v1",
+      "reveal_key": "pairs/pilot-01-ledger/v2-vs-v1/reveal_key.json",
+      "task_id": "pilot-01-ledger"
+    },
+    {
+      "judge_verdict": "pairs/pilot-02-pipeline/v2-vs-control/judge_verdict.md",
+      "matchup": "v2-vs-control",
+      "reveal_key": "pairs/pilot-02-pipeline/v2-vs-control/reveal_key.json",
+      "task_id": "pilot-02-pipeline"
+    },
+    {
+      "judge_verdict": "pairs/pilot-02-pipeline/v2-vs-v1/judge_verdict.md",
+      "matchup": "v2-vs-v1",
+      "reveal_key": "pairs/pilot-02-pipeline/v2-vs-v1/reveal_key.json",
+      "task_id": "pilot-02-pipeline"
+    },
+    {
+      "judge_verdict": "pairs/pilot-03-openrayneo-remote/v2-vs-control/judge_verdict.md",
+      "matchup": "v2-vs-control",
+      "reveal_key": "pairs/pilot-03-openrayneo-remote/v2-vs-control/reveal_key.json",
+      "task_id": "pilot-03-openrayneo-remote"
+    },
+    {
+      "judge_verdict": "pairs/pilot-03-openrayneo-remote/v2-vs-v1/judge_verdict.md",
+      "matchup": "v2-vs-v1",
+      "reveal_key": "pairs/pilot-03-openrayneo-remote/v2-vs-v1/reveal_key.json",
+      "task_id": "pilot-03-openrayneo-remote"
+    },
+    {
+      "judge_verdict": "pairs/pilot-03-openrayneo-remote/v1-vs-control/judge_verdict.md",
+      "matchup": "v1-vs-control",
+      "reveal_key": "pairs/pilot-03-openrayneo-remote/v1-vs-control/reveal_key.json",
+      "task_id": "pilot-03-openrayneo-remote"
+    },
+    {
+      "judge_verdict": "pairs/pilot-04-lark-scan/v2-vs-control/judge_verdict.md",
+      "matchup": "v2-vs-control",
+      "reveal_key": "pairs/pilot-04-lark-scan/v2-vs-control/reveal_key.json",
+      "task_id": "pilot-04-lark-scan"
+    },
+    {
+      "judge_verdict": "pairs/pilot-04-lark-scan/v2-vs-v1/judge_verdict.md",
+      "matchup": "v2-vs-v1",
+      "reveal_key": "pairs/pilot-04-lark-scan/v2-vs-v1/reveal_key.json",
+      "task_id": "pilot-04-lark-scan"
+    },
+    {
+      "judge_verdict": "pairs/pilot-04-lark-scan/v1-vs-control/judge_verdict.md",
+      "matchup": "v1-vs-control",
+      "reveal_key": "pairs/pilot-04-lark-scan/v1-vs-control/reveal_key.json",
+      "task_id": "pilot-04-lark-scan"
+    }
+  ],
+  "runs": [
+    {
+      "arm": "control",
+      "conversation_id": "0efd0daa-13b8-4a22-8575-505406e66713",
+      "git_sha": "9723dc6",
+      "scorecard": "runs/pilot-01-ledger/control/scorecard.json",
+      "task_id": "pilot-01-ledger"
+    },
+    {
+      "arm": "v1",
+      "conversation_id": "c94123bc-8cae-49d6-97bd-7cb273b8bbfe",
+      "git_sha": "8f0258d",
+      "scorecard": "runs/pilot-01-ledger/v1/scorecard.json",
+      "task_id": "pilot-01-ledger"
+    },
+    {
+      "arm": "v2",
+      "conversation_id": "b10a0be2-1fb3-464f-83a5-1b6dfb1f00e7",
+      "git_sha": "29209db",
+      "scorecard": "runs/pilot-01-ledger/v2/scorecard.json",
+      "task_id": "pilot-01-ledger"
+    },
+    {
+      "arm": "control",
+      "conversation_id": "27678d1a-920d-49db-8d89-d0058e9d6a9f",
+      "git_sha": "9723dc6",
+      "scorecard": "runs/pilot-02-pipeline/control/scorecard.json",
+      "task_id": "pilot-02-pipeline"
+    },
+    {
+      "arm": "v1",
+      "conversation_id": "b7b2cfbb-4d09-4660-b255-4e7cc814c76b",
+      "git_sha": "526e143",
+      "scorecard": "runs/pilot-02-pipeline/v1/scorecard.json",
+      "task_id": "pilot-02-pipeline"
+    },
+    {
+      "arm": "v2",
+      "conversation_id": "adafbde2-a1ba-45e8-9e41-3af83ea806f9",
+      "git_sha": "29209db",
+      "scorecard": "runs/pilot-02-pipeline/v2/scorecard.json",
+      "task_id": "pilot-02-pipeline"
+    },
+    {
+      "arm": "control",
+      "conversation_id": "486905a2-bece-4d9b-b85f-c68ea4964205",
+      "git_sha": "9723dc6",
+      "scorecard": "runs/pilot-03-openrayneo-remote/control/scorecard.json",
+      "task_id": "pilot-03-openrayneo-remote"
+    },
+    {
+      "arm": "v1",
+      "conversation_id": "72482339-32fb-47ee-911e-1a732336b2fa",
+      "git_sha": "526e143",
+      "scorecard": "runs/pilot-03-openrayneo-remote/v1/scorecard.json",
+      "task_id": "pilot-03-openrayneo-remote"
+    },
+    {
+      "arm": "v2",
+      "conversation_id": "4a76f845-493e-44aa-837d-6d090982d8e2",
+      "git_sha": "29209db",
+      "scorecard": "runs/pilot-03-openrayneo-remote/v2/scorecard.json",
+      "task_id": "pilot-03-openrayneo-remote"
+    },
+    {
+      "arm": "control",
+      "conversation_id": "f38df212-b551-4caa-a1d9-aeef207ae752",
+      "git_sha": "9723dc6",
+      "scorecard": "runs/pilot-04-lark-scan/control/scorecard.json",
+      "task_id": "pilot-04-lark-scan"
+    },
+    {
+      "arm": "v1",
+      "conversation_id": "ada131d6-a1b7-4fe8-9ed3-e3f88655edde",
+      "git_sha": "526e143",
+      "scorecard": "runs/pilot-04-lark-scan/v1/scorecard.json",
+      "task_id": "pilot-04-lark-scan"
+    },
+    {
+      "arm": "v2",
+      "conversation_id": "0de0d060-403b-4360-ba7a-b2403b0529e8",
+      "git_sha": "29209db",
+      "scorecard": "runs/pilot-04-lark-scan/v2/scorecard.json",
+      "task_id": "pilot-04-lark-scan"
+    }
+  ],
+  "schema_version": 1,
+  "suite": "full3arm-v2"
+}

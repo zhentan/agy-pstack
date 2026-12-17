@@ -1,0 +1,17 @@
+{
+  "X": {
+    "arm": "v2",
+    "conversation_id": "4a76f845-493e-44aa-837d-6d090982d8e2",
+    "run_dir": "<REPO_ROOT>/benchmarks/results/full3arm-v2/pilot-03-openrayneo-remote/v2-01",
+    "run_id": "full3arm-p3-v2-01"
+  },
+  "Y": {
+    "arm": "control",
+    "conversation_id": "486905a2-bece-4d9b-b85f-c68ea4964205",
+    "run_dir": "<REPO_ROOT>/benchmarks/results/full3arm-v2/pilot-03-openrayneo-remote/control-01",
+    "run_id": "full3arm-p3-control-01"
+  },
+  "exported_at": "2026-12-09T08:08:42Z",
+  "schema_version": 1,
+  "task_id": "pilot-03-openrayneo-remote"
+}

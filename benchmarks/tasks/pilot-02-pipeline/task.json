@@ -1,0 +1,29 @@
+{
+  "task_id": "pilot-02-pipeline",
+  "title": "Metrix v2: 4-Package Telemetry Spool, Windowed Rollup, Exporter & Signed Remote-Write CLI",
+  "time_cap_minutes": 35,
+  "test_cmd": [
+    "env",
+    "PYTHONPATH=packages/collector/src:packages/aggregator/src:packages/exporter/src:packages/cli/src",
+    "{python}",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "packages",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "holdout_cmd": [
+    "{python}",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "{task_dir}/holdout",
+    "-t",
+    "{task_dir}/holdout",
+    "-v"
+  ]
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Dr. Eggbot">
+  <title>Dr. Eggbot</title>
+  <line x1="64" y1="27" x2="64" y2="20" stroke="#F59E0B" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="64" cy="18" r="5" fill="#F59E0B" stroke="#1F2937" stroke-width="3"/>
+  <path d="M64 27 C87 27 105 56 105 80 C105 101 87 114 64 114 C41 114 23 101 23 80 C23 56 41 27 64 27 Z" fill="#FFF7E6" stroke="#1F2937" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="37" y="62" width="54" height="24" rx="12" fill="#1F2937"/>
+  <circle cx="52" cy="74" r="6" fill="#22D3EE"/>
+  <circle cx="76" cy="74" r="6" fill="#22D3EE"/>
+  <path d="M53 96 Q64 103 75 96" fill="none" stroke="#1F2937" stroke-width="4" stroke-linecap="round"/>
+  <rect x="57" y="39" width="14" height="14" rx="3" fill="#EF4444"/>
+  <rect x="62" y="42" width="4" height="8" fill="#FFFFFF"/>
+  <rect x="60" y="44" width="8" height="4" fill="#FFFFFF"/>
+</svg>

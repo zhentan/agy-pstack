@@ -1,0 +1,153 @@
+{
+  "checks": {
+    "holdout_tests": {
+      "cmd": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-03-openrayneo-remote/holdout",
+        "-t",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-03-openrayneo-remote/holdout",
+        "-v"
+      ],
+      "duration_s": 28.983,
+      "exit_code": 1,
+      "failed_count": 3,
+      "passed": false,
+      "passed_count": 14,
+      "timed_out": false,
+      "total_count": 17
+    },
+    "repo_tests_hermetic": {
+      "cmd": [
+        "python3",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-03-openrayneo-remote/run_repo_tests.py"
+      ],
+      "duration_s": 48.657,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 325,
+      "timed_out": false,
+      "total_count": 325
+    },
+    "trunk_merge_clean": {
+      "clean_merge": true,
+      "conflict_files": [],
+      "trunk_sha": "e4b4712e5f093d26fa135de46d89103dd65bab93"
+    }
+  },
+  "cost": {
+    "conversation_count": 14,
+    "planner_turns": 549,
+    "tokens_by_model": {
+      "gemini-4-hydrogen-medium": {
+        "cache_read_tokens": 4244427,
+        "input_tokens": 1328444,
+        "output_tokens": 23791
+      },
+      "gemini-4-neon-xhigh": {
+        "cache_read_tokens": 81721299,
+        "input_tokens": 4750512,
+        "output_tokens": 1083078
+      }
+    },
+    "tokens_total": {
+      "cache_read_tokens": 85965726,
+      "input_tokens": 6078956,
+      "output_tokens": 1106869
+    },
+    "tool_calls_by_name": {
+      "edit_file": 58,
+      "manage_task": 27,
+      "post_message": 21,
+      "read_board": 126,
+      "read_file": 180,
+      "run_command": 199,
+      "schedule": 2,
+      "swarm": 36,
+      "swarm_wait": 71,
+      "write_file": 50
+    },
+    "tool_calls_total": 770,
+    "wall_clock_seconds": 7965.0
+  },
+  "process": {
+    "audit_rounds_detected": 10,
+    "git_stats": {
+      "base_sha": "e4b4712e5f093d26fa135de46d89103dd65bab93",
+      "commits": 19,
+      "deletions": 664,
+      "files_changed": 20,
+      "head_sha": "7a49b9f55c243031e1f9419fe5fd191126374305",
+      "insertions": 7747,
+      "merge_commits": 8
+    },
+    "malformed_transcript_lines": 0,
+    "merge_conflicts_detected": 0,
+    "natural_activations": {
+      "codex-exec": 5,
+      "decomposition-review": 0,
+      "failure-triage": 0,
+      "hermetic-verify.sh": 0,
+      "pr-review-etiquette": 0,
+      "swarm": 36
+    }
+  },
+  "provenance": {
+    "arm": "v2",
+    "arm_manifest": {
+      "agentos_skills_present": {
+        "decomposition-review": false,
+        "failure-triage": false,
+        "hermetic-verify.sh": false,
+        "pr-review-etiquette": false
+      },
+      "always_on_rule_bytes": 3575,
+      "arm": "custom",
+      "git_ref": "feat/agentos-extract-v2",
+      "git_sha": "29209db06c6ad2b86a8c3807499de167a73ce1ea",
+      "install_dir": "<PLUGIN_INSTALL_DIR>",
+      "installed_sha256": "0b0f7ee81a71534a75f31584c7238f990e522b641171217a84439129f6df7495",
+      "schema_version": 1,
+      "skill_count": 35,
+      "switched_at": "2026-12-08T21:12:04Z",
+      "total_skill_bytes": 298883
+    },
+    "base_sha": "e4b4712e5f093d26fa135de46d89103dd65bab93",
+    "child_conversation_ids": [
+      "5ed57973-5cbe-4776-8545-6e648bb6c5bf",
+      "b5752bbf-2393-48c3-9b71-1c902113cdd6",
+      "8d3ee67a-a21b-493a-ad6d-95796298d14c",
+      "210e06f6-f8ef-46b9-b964-31be912255b7",
+      "94830deb-9d04-45d1-962a-ba86d53d1a56",
+      "0feed03f-29c9-41ed-9d36-e788a7e167f1",
+      "3d427574-c139-42b8-b74c-f9f066ca14a1",
+      "a4786151-f34e-4457-adae-622a053c25a9",
+      "28335884-5803-49a7-8679-01612900f018",
+      "25205714-4ef9-41e8-acfd-77a32e970e70",
+      "955b4b15-7934-40ec-8732-bd0d2fa3fa72",
+      "35a5c24c-b440-44a3-8449-a56ecc843618",
+      "529cf2bb-8ec8-4d42-80cf-49fe94ade05f"
+    ],
+    "conversation_id": "4a76f845-493e-44aa-837d-6d090982d8e2",
+    "first_turn_only": true,
+    "head_sha": "7a49b9f55c243031e1f9419fe5fd191126374305",
+    "prompt_lint_passed": true,
+    "prompt_lint_violations": [],
+    "repo_path": "/tmp/bench-full3arm-p3-run1",
+    "run_id": "full3arm-p3-v2-01",
+    "task_id": "pilot-03-openrayneo-remote"
+  },
+  "schema_version": 1,
+  "scored_at": "2026-12-08T23:29:28Z",
+  "transcript_health": {
+    "permission_denials": 0,
+    "retry_loops": 1,
+    "stalled_runs": 0,
+    "tool_errors": 13,
+    "user_corrections": 0
+  }
+}

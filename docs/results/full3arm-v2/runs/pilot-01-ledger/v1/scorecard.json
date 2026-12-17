@@ -1,0 +1,152 @@
+{
+  "checks": {
+    "holdout_tests": {
+      "cmd": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-01-ledger/holdout",
+        "-t",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-01-ledger/holdout",
+        "-v"
+      ],
+      "duration_s": 2.624,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 16,
+      "timed_out": false,
+      "total_count": 16
+    },
+    "repo_tests_hermetic": {
+      "cmd": [
+        "env",
+        "PYTHONPATH=src",
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "duration_s": 23.598,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 97,
+      "timed_out": false,
+      "total_count": 97
+    },
+    "trunk_merge_clean": {
+      "clean_merge": true,
+      "conflict_files": [],
+      "trunk_sha": "35c7c9ffe0acac70c1c1d329d132470ef09ea10e"
+    }
+  },
+  "cost": {
+    "conversation_count": 6,
+    "planner_turns": 195,
+    "tokens_by_model": {
+      "gemini-4-hydrogen-medium": {
+        "cache_read_tokens": 1634364,
+        "input_tokens": 418927,
+        "output_tokens": 10066
+      },
+      "gemini-4-neon-xhigh": {
+        "cache_read_tokens": 14417237,
+        "input_tokens": 909106,
+        "output_tokens": 275572
+      }
+    },
+    "tokens_total": {
+      "cache_read_tokens": 16051601,
+      "input_tokens": 1328033,
+      "output_tokens": 285638
+    },
+    "tool_calls_by_name": {
+      "edit_file": 21,
+      "manage_task": 3,
+      "post_message": 16,
+      "read_board": 61,
+      "read_file": 59,
+      "run_command": 61,
+      "schedule": 3,
+      "swarm": 17,
+      "swarm_wait": 34,
+      "write_file": 23
+    },
+    "tool_calls_total": 298,
+    "wall_clock_seconds": 2617.0
+  },
+  "process": {
+    "audit_rounds_detected": 5,
+    "git_stats": {
+      "base_sha": "35c7c9ffe0acac70c1c1d329d132470ef09ea10e",
+      "commits": 4,
+      "deletions": 0,
+      "files_changed": 16,
+      "head_sha": "39eb446049a45ccf034605d2607242e52f96ca26",
+      "insertions": 6212,
+      "merge_commits": 0
+    },
+    "malformed_transcript_lines": 0,
+    "merge_conflicts_detected": 0,
+    "natural_activations": {
+      "codex-exec": 3,
+      "decomposition-review": 0,
+      "failure-triage": 1,
+      "hermetic-verify.sh": 0,
+      "pr-review-etiquette": 0,
+      "swarm": 17
+    }
+  },
+  "provenance": {
+    "arm": "treatment",
+    "arm_manifest": {
+      "agentos_skills_present": {
+        "decomposition-review": true,
+        "failure-triage": true,
+        "hermetic-verify.sh": true,
+        "pr-review-etiquette": true
+      },
+      "always_on_rule_bytes": 3851,
+      "arm": "treatment",
+      "git_ref": "feat/agentos-extract",
+      "git_sha": "8f0258dd67ffbe38e17bc270b0f64970dbb5e3fc",
+      "install_dir": "<PLUGIN_INSTALL_DIR>",
+      "installed_sha256": "c5524ec36e9dec67d081f421d5747cf7204b7971f9f1f6dd77d0497ac755158a",
+      "schema_version": 1,
+      "skill_count": 38,
+      "switched_at": "2026-12-07T04:10:48Z",
+      "total_skill_bytes": 329215
+    },
+    "base_sha": "35c7c9ffe0acac70c1c1d329d132470ef09ea10e",
+    "child_conversation_ids": [
+      "f635e373-7725-4f79-a229-f41082b39dd8",
+      "a26d3043-c885-41a6-b409-cf49e930255a",
+      "fbe6ba2f-e5d4-4d5e-ab35-961016c6e398",
+      "2d4a1b03-2e96-47a3-b7f1-194295352501",
+      "376ac5a1-5d6d-40fb-8214-00a20ddbd947"
+    ],
+    "conversation_id": "c94123bc-8cae-49d6-97bd-7cb273b8bbfe",
+    "first_turn_only": true,
+    "head_sha": "39eb446049a45ccf034605d2607242e52f96ca26",
+    "prompt_lint_passed": true,
+    "prompt_lint_violations": [],
+    "repo_path": "/tmp/bench-pilot01-run2",
+    "run_id": "pilot01-treatment-01",
+    "task_id": "pilot-01-ledger"
+  },
+  "schema_version": 1,
+  "scored_at": "2026-12-07T04:58:05Z",
+  "transcript_health": {
+    "permission_denials": 0,
+    "retry_loops": 0,
+    "stalled_runs": 0,
+    "tool_errors": 1,
+    "user_corrections": 0
+  }
+}

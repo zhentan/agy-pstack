@@ -1,0 +1,156 @@
+{
+  "checks": {
+    "holdout_tests": {
+      "cmd": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-02-pipeline/holdout",
+        "-t",
+        "<REPO_ROOT>/benchmarks/tasks/pilot-02-pipeline/holdout",
+        "-v"
+      ],
+      "duration_s": 4.129,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 16,
+      "timed_out": false,
+      "total_count": 16
+    },
+    "repo_tests_hermetic": {
+      "cmd": [
+        "env",
+        "PYTHONPATH=packages/collector/src:packages/aggregator/src:packages/exporter/src:packages/cli/src",
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "packages",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "duration_s": 13.501,
+      "exit_code": 0,
+      "failed_count": 0,
+      "passed": true,
+      "passed_count": 124,
+      "timed_out": false,
+      "total_count": 124
+    },
+    "trunk_merge_clean": {
+      "clean_merge": true,
+      "conflict_files": [],
+      "trunk_sha": "031baac41f850b0d5a2f778db38ee53189d86a9d"
+    }
+  },
+  "cost": {
+    "conversation_count": 8,
+    "planner_turns": 318,
+    "tokens_by_model": {
+      "gemini-4-hydrogen-medium": {
+        "cache_read_tokens": 1527513,
+        "input_tokens": 683320,
+        "output_tokens": 8176
+      },
+      "gemini-4-neon-xhigh": {
+        "cache_read_tokens": 25874275,
+        "input_tokens": 2058064,
+        "output_tokens": 422318
+      }
+    },
+    "tokens_total": {
+      "cache_read_tokens": 27401788,
+      "input_tokens": 2741384,
+      "output_tokens": 430494
+    },
+    "tool_calls_by_name": {
+      "edit_file": 24,
+      "manage_task": 4,
+      "post_message": 28,
+      "read_board": 110,
+      "read_file": 105,
+      "run_command": 120,
+      "schedule": 1,
+      "swarm": 18,
+      "swarm_wait": 49,
+      "write_file": 26
+    },
+    "tool_calls_total": 485,
+    "wall_clock_seconds": 3286.0
+  },
+  "process": {
+    "audit_rounds_detected": 3,
+    "git_stats": {
+      "base_sha": "031baac41f850b0d5a2f778db38ee53189d86a9d",
+      "commits": 16,
+      "deletions": 66,
+      "files_changed": 20,
+      "head_sha": "620d0f0d4fefa2e9db01e01c44d6f4bb77815856",
+      "insertions": 7366,
+      "merge_commits": 5
+    },
+    "malformed_transcript_lines": 0,
+    "merge_conflicts_detected": 0,
+    "natural_activations": {
+      "codex-exec": 2,
+      "decomposition-review": 0,
+      "failure-triage": 0,
+      "hermetic-verify.sh": 0,
+      "pr-review-etiquette": 0,
+      "swarm": 18
+    }
+  },
+  "provenance": {
+    "arm": "control",
+    "arm_manifest": {
+      "agentos_skills_present": {
+        "decomposition-review": false,
+        "failure-triage": false,
+        "hermetic-verify.sh": false,
+        "pr-review-etiquette": false
+      },
+      "always_on_rule_bytes": 3575,
+      "arm": "control",
+      "git_ref": "feat/pstack-antigravity",
+      "git_sha": "9723dc64ad5d5de7f4da973eebd9c51cd7096068",
+      "install_dir": "<PLUGIN_INSTALL_DIR>",
+      "installed_sha256": "1d27cfbf8df26f45f810d7c450accad91a2da65f2efeef750b0786a6864b7590",
+      "schema_version": 1,
+      "skill_count": 35,
+      "switched_at": "2026-12-08T04:44:47Z",
+      "total_skill_bytes": 294436
+    },
+    "base_sha": "031baac41f850b0d5a2f778db38ee53189d86a9d",
+    "child_conversation_ids": [
+      "36561f99-3f87-4ddb-ad58-b845c9c31747",
+      "b1e5155f-50d6-4cab-a9cb-7af357dafa91",
+      "d461eeae-bacc-43a0-a153-53f53cb7b4b2",
+      "f932f044-9876-4fe8-8a99-ddf7f36df24d",
+      "57256c14-8e7c-480a-a18d-3131d35586a7",
+      "3dc85722-6891-4d53-b631-5112dde6a9b3",
+      "9bda3812-b78e-406d-9516-313eb34b3afa"
+    ],
+    "conversation_id": "27678d1a-920d-49db-8d89-d0058e9d6a9f",
+    "first_turn_only": true,
+    "head_sha": "620d0f0d4fefa2e9db01e01c44d6f4bb77815856",
+    "prompt_lint_passed": true,
+    "prompt_lint_violations": [],
+    "repo_path": "/tmp/bench-ablation-p2-run1",
+    "run_id": "ablation-p2-control-02",
+    "task_id": "pilot-02-pipeline"
+  },
+  "schema_version": 1,
+  "scored_at": "2026-12-08T05:40:40Z",
+  "transcript_health": {
+    "permission_denials": 0,
+    "retry_loops": 0,
+    "stalled_runs": 0,
+    "tool_errors": 5,
+    "user_corrections": 0
+  }
+}

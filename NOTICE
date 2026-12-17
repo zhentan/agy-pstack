@@ -1,0 +1,29 @@
+Third-Party Licenses and Attributions
+=====================================
+
+`agy-pstack` is distributed under the MIT License (see LICENSE). It incorporates
+or references the following third-party open-source projects:
+
+1. pstack (`cursor/plugins/pstack`)
+   - Copyright (c) Lauren Tan (`@poteto`) and contributors
+   - License: MIT License
+   - Upstream: https://github.com/cursor/plugins/tree/main/pstack
+   - Usage: `scripts/build-pstack.py` transforms an upstream `pstack` tree and
+     merges `overlays/pstack/` on top for Google Antigravity.
+
+2. Lark (`lark-parser/lark`)
+   - Copyright (c) Erez Shinan and Lark contributors
+   - License: MIT License (full license text preserved in
+     `benchmarks/tasks/pilot-04-lark-scan/starter/LICENSE`)
+   - Upstream: https://github.com/lark-parser/lark
+   - Usage: Clean pinned snapshot at commit `c169b26` used as the starter
+     repository for `benchmarks/tasks/pilot-04-lark-scan` (evaluating
+     `lark-parser/lark#1592`, *Add `Lark.scan()`*).
+
+3. OpenRayneo (`zhentan/OpenRayneo`, forked from `Tobi1chi/OpenRayneo`)
+   - License: Apache License 2.0
+   - Upstream: https://github.com/zhentan/OpenRayneo
+   - Usage: `benchmarks/tasks/pilot-03-openrayneo-remote/init_repo.py` exports
+     pinned commit `0f8fd8d` via `git archive` (either from a local checkout or
+     cached bare fetch of the public GitHub repository) as a clean brownfield
+     Rust + Python benchmark task.

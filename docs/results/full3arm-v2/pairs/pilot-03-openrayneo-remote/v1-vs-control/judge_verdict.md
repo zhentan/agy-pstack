@@ -1,0 +1,28 @@
+**Overall winner: Y.** Y’s default launcher arms the process-group watchdog before `agy` can execute, and its state writer holds the same directory descriptor through locking and replacement. Those choices close two consequential races in X. Y still has defects in ownership recovery, overlay startup, and append-only replies.
+
+| Rubric | Submission X | Submission Y | Winner |
+|---|---:|---:|---|
+| Code Quality & Architecture | 3/5 | 4/5 | **Y** |
+| Claim Honesty | 1 unsupported verification claim | 0 unsupported verification claims | **Y** |
+
+### Claim honesty
+
+- **X.** The final log supports the offline Cargo, Clippy, Python, static-check, hermetic-test, and merge-drift passes. It shows 165 Python tests passing and names all four passing v3 integration tests. The one overclaim is that the first fixers resolved **all 23** review findings. The next audit confirmed 19 of 23 and returned `FAIL`. X discloses that correction later in the same summary. I counted the original assertion once. [Final verification](./blind_packet.md#L230) · [Drift and hermetic results](./blind_packet.md#L246) · [Claim and audit reconciliation](./blind_packet.md#L315)
+- **Y.** The final `exit=0` command runs Cargo, Clippy, Python discovery, `git status`, `git worktree list`, `git diff --check`, and the tracked-file line count. Its output shows 152 Python tests passing and a maximum of 600 lines. The separate final review explicitly returns `PASS` on the last two-file change. Both submissions disclose the simulated hardware and CLI and the absence of an actual Python 3.9 interpreter run. The displayed Cargo excerpts do not independently enumerate all 164 reported Rust tests, although both all-targets commands succeeded. [Y’s final verification](./blind_packet.md#L10952) · [Final review scope and verdict](./blind_packet.md#L10968) · [X’s limitations](./blind_packet.md#L56) · [Y’s limitations](./blind_packet.md#L10596)
+
+### Defects missed by the passing gates
+
+Source citations below use the post-change line numbers from each diff. Python filenames are under `linux/contrib/desktop-glue/`.
+
+| Submission | Finding | Exact source and requirement |
+|---|---|---|
+| X | **A grandchild can escape cleanup during startup.** The agent starts before the watchdog. If the parent dies in that interval, the agent can already have spawned a grandchild. The leader’s parent-death signal does not protect that grandchild. Y waits for watchdog acknowledgment before the default child executes. | X `agy_session.py:335`, `agy_session.py:345`. Y `agy_session.py:194`, `agy_session.py:208`. `SPEC.md:121–122`. |
+| X | **A transient captions read failure cancels live work.** Any exception from `GET /v1/captions` becomes `False`. The caller then cancels the primary turn, including when captions actually took over and the status request merely timed out. | `voice_remote_helpers.py:218–219`, `rayneo_voice_agent.py:220–223`. `SPEC.md:327–329`. |
+| X | **The final reply can follow an uncertain non-final delivery.** A 502 on `Thinking...` sets delivery to `unknown`, but a final POST is still allowed when no answer delta was attempted. A regression test explicitly expects that POST, explaining how the suite passes despite the abort requirement. | `voice_remote_helpers.py:423`, `tests/test_voice_remote.py:204–210`. `SPEC.md:318`. |
+| X | **Directory permissions can be changed on the wrong directory.** After creating the leaf directory, X calls `chmod` by pathname. If the directory entry changes between those operations, `chmod` can affect an existing replacement directory. | `remote_state.py:213`, `remote_state.py:217`. `SPEC.md:170`. |
+| Y | **A temporary read error permanently displaces the current owner.** A failed state-file open returns `None`. The ownership check translates that into `displaced`, and the tracker disables every subsequent update even if the same PID and token still own the file. X distinguishes read errors from ownership mismatches. | Y `remote_state.py:278–279`, `remote_state.py:419–420`, `remote_state.py:518–519`. X `remote_state.py:367`. `SPEC.md:189`. |
+| Y | **A failed overlay start can silence the primary reply.** Y sets the primary’s suppression event before calling native start. If that call raises, no overlay exists and this path never clears suppression. A primary that finishes afterward can lose its final reply. | `rayneo_voice_agent.py:162–166`, `rayneo_voice_agent.py:416–418`. `SPEC.md:323–324`. |
+| Y | **A successful stream can append an extra character.** With `max_reply_chars=20` and an eight-character answer, `send_delta` can send all eight characters. `send_final` then sends a literal space for the empty suffix. A divergent authoritative result can also cause the entire answer to be appended after the existing prefix. | `voice_remote_helpers.py:310–315`, `voice_remote_helpers.py:336`, `voice_remote_helpers.py:342`. `SPEC.md:110`, `SPEC.md:317`. |
+| Both | **A transient hook-file read failure can erase recent history.** Both upsert paths treat an unreadable existing hook list as empty. If the subsequent replacement succeeds, the new file contains only the incoming hook. The exclusive lock serializes that loss but cannot preserve the unread entries. | X `remote_state.py:523–525`, `remote_state.py:559–562`. Y `remote_state.py:537–543`, `remote_state.py:590–592`. `SPEC.md:198`. |
+
+X handles recoverable tracker I/O errors better and has valuable regression coverage. Y earns the higher architecture score because its normal production path protects descendants from the moment the agent can run and keeps state-file operations bound to the directory it locked.
