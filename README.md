@@ -40,6 +40,9 @@ Self-contained plugin for designing focused custom agents and recurring sidecar 
 - **Hardened atomic installer (`scripts/build-dreggbot.py`):** Staged copy, pre-swap `agy plugin validate --strict`, exclusive `fcntl.flock`, and safe rollback.
 
 ### 3. `pstack-evolve` Companion Plugin (`scripts/build-evolve.py` + `plugins/pstack-evolve/` + `benchmarks/evolve_skill.py`)
+
+> **Multi-harness home (Codex CLI + Antigravity + standalone `audit-cap`):** `pstack-evolve` now lives in its dedicated multi-harness repository **[`zhentan/pstack-evolve`](https://github.com/zhentan/pstack-evolve)** (native Codex marketplace `codex plugin marketplace add zhentan/pstack-evolve` + seamless in-place Antigravity upgrade via `scripts/install.py --harness antigravity`). Use `zhentan/pstack-evolve` for new installs and updates; the Antigravity-only copy here is retained for legacy `v2.1.1` reference.
+
 Self-contained companion plugin (`+0 B` added to `pstack`, all 6 skills `disable-model-invocation: true`) for private workspace memory, draft-only nightly dreaming, 3-layer progress reporting, and Karpathy-style eval-gated skill evolution:
 - **Private workspace memory (`/memory-init`, `/taste`, `/memory-handoff`):** Idempotently scaffolds a private local git repo at `~/Projects/.pstack-evolve/memory/` (configurable via `--dir` / `PSTACK_MEMORY_DIR`) wired across all `~/Projects/*` repos by one `<= 500 B` global pointer rule (`~/.gemini/config/rules/pstack-memory.md`).
 - **Draft-only nightly dreaming & 3-layer progress proof (`/dream`, `/dream-review`):** Cross-project loopback-only scanner (`dream_scan.py`) with secret redaction, anti-bloat cap (`<= 3` cited drafts in `proposed/YYYY-MM-DD.md`), aggregate friction telemetry (`metrics/daily_telemetry.jsonl`), failure-to-eval capture (`evolve_report.py add-case`), and weekly verdict reports (`reports/YYYY-Www.md`), monitored by `/routine-healthcheck`.
